@@ -1,0 +1,432 @@
+[
+  {
+    "date": "2022-03-29",
+    "description": "Demat Transfer In",
+    "amount": "228584.16",
+    "units": "3413.742",
+    "nav": "66.96",
+    "balance": "3413.742",
+    "type": "PURCHASE",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-05-26",
+    "description": "Purchase",
+    "amount": "79996.00",
+    "units": "1286.109",
+    "nav": "62.20",
+    "balance": "4699.851",
+    "type": "PURCHASE",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-05-26",
+    "description": "*** Stamp Duty ***",
+    "amount": "4.00",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-07-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "729.114",
+    "nav": "65.83",
+    "balance": "5428.965",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-07-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-08-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "701.925",
+    "nav": "68.38",
+    "balance": "6130.890",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-08-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-09-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "665.986",
+    "nav": "72.07",
+    "balance": "6796.876",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-09-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-10-25",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "672.895",
+    "nav": "71.33",
+    "balance": "7469.771",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-10-25",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-11-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "677.167",
+    "nav": "70.88",
+    "balance": "8146.938",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-11-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-12-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "675.072",
+    "nav": "71.10",
+    "balance": "8822.010",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2022-12-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-01-23",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "674.408",
+    "nav": "71.17",
+    "balance": "9496.418",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-01-23",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-02-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "680.431",
+    "nav": "70.54",
+    "balance": "10176.849",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-02-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-03-23",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "694.711",
+    "nav": "69.09",
+    "balance": "10871.560",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-03-23",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-04-24",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "672.235",
+    "nav": "71.40",
+    "balance": "11543.795",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-04-24",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-05-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "634.050",
+    "nav": "75.70",
+    "balance": "12177.845",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-05-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-06-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "591.395",
+    "nav": "81.16",
+    "balance": "12769.240",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-06-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-07-24",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "579.192",
+    "nav": "82.87",
+    "balance": "13348.432",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-07-24",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-08-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "566.410",
+    "nav": "84.74",
+    "balance": "13914.842",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-08-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-09-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "550.431",
+    "nav": "87.20",
+    "balance": "14465.273",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-09-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-10-23",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "554.117",
+    "nav": "86.62",
+    "balance": "15019.390",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-10-23",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-11-22",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "516.103",
+    "nav": "93.00",
+    "balance": "15535.493",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-11-22",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-12-26",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "498.521",
+    "nav": "96.28",
+    "balance": "16034.014",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2023-12-26",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2024-01-23",
+    "description": "Systematic Investment (1)",
+    "amount": "47997.60",
+    "units": "494.057",
+    "nav": "97.15",
+    "balance": "16528.071",
+    "type": "PURCHASE_SIP",
+    "dividend_rate": null
+  },
+  {
+    "date": "2024-01-23",
+    "description": "*** Stamp Duty ***",
+    "amount": "2.40",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STAMP_DUTY_TAX",
+    "dividend_rate": null
+  },
+  {
+    "date": "2024-02-21",
+    "description": "Redemption less TDS, STT",
+    "amount": "-613405.07",
+    "units": "-6080.000",
+    "nav": "100.89",
+    "balance": "10448.071",
+    "type": "REDEMPTION",
+    "dividend_rate": null
+  },
+  {
+    "date": "2024-02-21",
+    "description": "*** STT Paid ***",
+    "amount": "6.13",
+    "units": null,
+    "nav": null,
+    "balance": null,
+    "type": "STT_TAX",
+    "dividend_rate": null
+  }
+]
